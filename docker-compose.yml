@@ -1,0 +1,13 @@
+version: '3'
+services:
+  file-service:
+    build: ./file-service
+    ports:
+      - "8081:8081"
+    volumes:
+      - ./file-service/uploads:/app/uploads
+
+  metadata-service:
+    build: ./metadata-service
+    ports:
+      - "8082:8082"

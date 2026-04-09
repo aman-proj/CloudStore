@@ -1,0 +1,1 @@
+Placeholder for maven-wrapper.jar. In real project, generate via Spring Initializr.
